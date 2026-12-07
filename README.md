@@ -36,7 +36,8 @@ not written yet.
 | codex-cli | B | `codex exec` | answered |
 | cursor-agent | B | `cursor-agent -p --trust` | answered |
 | amp | B | `amp -x` | disabled: execute mode uses paid credits only |
-| rigel-coder | L | Loadout endpoint on rigel, profile `coder-16k` (16K context) | answered |
+| rigel-coder | L | Ternary Bonsai 2.5 27B on rigel behind `bonsai-swap` (`http://rigel:8110`, started on demand, 16K context) | answered |
+| rigel-coder-7b | L | Loadout endpoint on rigel, profile `coder-16k` (16K context); fallback for rigel-coder | answered |
 | kilo, ovh | A | keyless endpoints | both answered |
 | groq | K | free API key | answered |
 | cloudflare | K | free API token and account id | answered |

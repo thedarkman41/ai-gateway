@@ -12,7 +12,7 @@
     {"id": "gemini-cli", "tier": "B", "kind": "cli", "bin": "gemini", "version_args": ["--version"], "ask_args": ["-p", "{prompt}"]},
     {"id": "qwen-code", "tier": "B", "kind": "cli", "bin": "qwen", "version_args": ["--version"], "ask_args": ["-p", "{prompt}"]},
     {"id": "copilot-cli", "tier": "B", "kind": "cli", "bin": "copilot", "version_args": ["--version"], "ask_args": ["-p", "{prompt}"]},
-    {"id": "opencode", "tier": "B", "kind": "cli", "bin": "opencode", "version_args": ["--version"], "ask_args": ["run", "{prompt}"]},
+    {"id": "opencode", "tier": "B", "kind": "cli", "bin": "opencode", "version_args": ["--version"], "ask_args": ["run", "--standalone", "{prompt}"]},
     {"id": "codex-cli", "tier": "B", "kind": "cli", "bin": "codex", "version_args": ["--version"], "ask_args": ["exec", "{prompt}"]},
 
     {"id": "muse-mailbox", "tier": "C", "kind": "none", "note": "Meta AI as MCP host; needs the mailbox and a tunnel (phase 5)"},
